@@ -1,0 +1,6 @@
+[package]
+name = "fundamentals_of_asynchronous_programming_async_await_futures_and_streams"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
